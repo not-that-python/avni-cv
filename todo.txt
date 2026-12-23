@@ -9,11 +9,11 @@ add competitions tab for e.g. UKMT, foo:bar, hackathons etc. (done!)
 
 wics advice
 - remove personal profile (not needed because of cover letter)
-- remove secondary school
-- add my linkedin and github
+- remove secondary school (done!)
+- add my linkedin and github (done!)
 - combine skills with tech stack (done!)
 - make the languages side by side, like the skills (done!)
 - IMPORTANT: talk more about each project e.g. if they had any impact
 - IMPORTANT: talk more about what i did in my svastia research
 - turn extracurriculars into INterests or Other
-- put work experiences higher up and skills & tech stack towards the bottom
+- put work experiences higher up and skills & tech stack towards the bottom (done!)
