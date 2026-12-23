@@ -94,6 +94,37 @@ body {
     font-weight: 600;
     font-size: 0.95rem;
 }
+
+/* Skills sublists */
+
+.skills-list {
+    align-items: center;  /* stops other bubbles stretching taller */
+}
+
+/* lets the sublist sit next to its label */
+.skills-list > li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.skills-list ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+}
+
+/* dark bubbles with light text */
+.skills-list ul li {
+    background: #1e3a8a;
+    color: #dbeafe;
+    padding: 0.1rem 0.8rem;
+    font-size: 0.85rem;
+}
 /* Languages */
 .indent {
     margin-left: 20px;
